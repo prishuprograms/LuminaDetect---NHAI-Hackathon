@@ -1,0 +1,14 @@
+# Replace 'datasets/road_signs' with the path to your actual downloaded dataset
+path: ./datasets/road_signs
+train: images/train
+val: images/val
+test: images/test
+
+# Number of classes
+nc: 3
+
+# Class names mapping
+names:
+  0: "Road Sign"
+  1: "Lane Marking"
+  2: "Reflector"

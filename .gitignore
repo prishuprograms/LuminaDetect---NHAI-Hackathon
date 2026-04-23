@@ -1,0 +1,30 @@
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Environment Variables (CRITICAL: DO NOT PUSH API KEYS)
+.env
+.env.*
+*.env
+
+# System & IDE files
+.DS_Store
+.vscode/
+.idea/
+
+# Project Specific Ignored Files
+backend/retroreflectivity*.db
+backend/uploads/
+backend/ai_module/weights/
+NHAI_Hackathon_Submission.zip
+NHAI_Submission/

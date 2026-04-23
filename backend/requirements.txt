@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+sqlalchemy
+ultralytics
+opencv-python-headless
+numpy
+roboflow
+python-dotenv
