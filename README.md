@@ -11,6 +11,7 @@ It provides an AI pipeline, a FastAPI backend, and an Aesthetic React-based "Dig
 - `/ai_training` - Scripts and configurations required to train the YOLOv8 model on custom retroreflectivity data.
 
 ---
+Deployed Prototype : https://lumina-detect-nhai-hackathon.vercel.app/
 
 ## 🚀 Step-by-Step Execution Guide
 
